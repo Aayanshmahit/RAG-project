@@ -1,0 +1,25 @@
+{
+  "chunks": [
+    {
+      "start": 0,
+      "end": 3,
+      "text": " Hi guys, welcome to my youtube channel"
+    },
+    {
+      "start": 3,
+      "end": 6.08,
+      "text": " In today's video, we are going to study gradient descent"
+    },
+    {
+      "start": 6.08,
+      "end": 9.38,
+      "text": " So if you have spent some time while studying machine learning"
+    },
+    {
+      "start": 9.38,
+      "end": 11,
+      "text": " I am very happy to welcome you"
+    }
+  ],
+  "text": " Hi guys, welcome to my youtube channel In today's video, we are going to study gradient descent So if you have spent some time while studying machine learning I am very happy to welcome you"
+}
